@@ -16,7 +16,7 @@
     "#293548"
   ],
   "try_on_model": "tryon-massimo.png",
-  "updated_at": "2026-10-21T04:49:26.907Z",
+  "updated_at": "2026-11-28T07:50:13.735Z",
   "seasonal": [
     {
       "id": "massimo-spring",
@@ -634,9 +634,9 @@
         "evidence": "Official category route; exact live item pending"
       },
       "link_check": {
-        "state": "ok",
-        "status": 200,
-        "checked_at": "2026-10-20T17:08:00.085Z"
+        "state": "unverified",
+        "status": 0,
+        "checked_at": "2026-11-28T07:50:13.718Z"
       }
     },
     {
