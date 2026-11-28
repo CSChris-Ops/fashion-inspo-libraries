@@ -2,7 +2,7 @@
 // visitor has seen stored on the device, so returning visits never re-download
 // what is already there. The version line below is rewritten by
 // scripts/catalogue-pipeline.mjs whenever catalogue content changes.
-const CACHE_VERSION='fil-b33ec514f9afef46';
+const CACHE_VERSION='fil-5f3d57812b083ea8';
 const SHELL_CACHE=`${CACHE_VERSION}-shell`;
 const DATA_CACHE='fil-data';
 const ASSET_CACHE='fil-assets-v1';

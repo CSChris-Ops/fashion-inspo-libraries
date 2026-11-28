@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "content_hash": "b33ec514f9afef46",
-  "generated_at": "2026-11-28T07:50:13.735Z",
+  "content_hash": "5f3d57812b083ea8",
+  "generated_at": "2026-11-28T20:03:25.923Z",
   "sync": {
     "poll_seconds": 300
   },
@@ -22,8 +22,8 @@
       "id": "massimo",
       "label": "Massimo Dutti",
       "path": "data/catalogues/massimo.json",
-      "hash": "d00a36e9688ba1b3",
-      "updated_at": "2026-11-28T07:50:13.735Z",
+      "hash": "d08424aa5fd2dcb4",
+      "updated_at": "2026-11-28T20:03:25.923Z",
       "counts": {
         "seasonal": 4,
         "formulas": 18,
@@ -61,7 +61,7 @@
   },
   "wardrobe": {
     "path": "data/wardrobe.json",
-    "hash": "b3b32e7b6359475e",
+    "hash": "91b38e6d567c6e32",
     "pieces": 282
   },
   "assets": [
