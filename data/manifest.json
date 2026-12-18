@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "content_hash": "5f3d57812b083ea8",
-  "generated_at": "2026-11-28T20:03:25.923Z",
+  "content_hash": "803e3c69fde20171",
+  "generated_at": "2026-12-18T21:59:59.335Z",
   "sync": {
     "poll_seconds": 300
   },
@@ -10,8 +10,8 @@
       "id": "hm",
       "label": "H&M",
       "path": "data/catalogues/hm.json",
-      "hash": "f12dc5da5f0bc1fe",
-      "updated_at": "2026-10-27T12:13:00.132Z",
+      "hash": "5d4a5d595da77a86",
+      "updated_at": "2026-12-18T21:59:59.335Z",
       "counts": {
         "seasonal": 4,
         "formulas": 24,
@@ -61,7 +61,7 @@
   },
   "wardrobe": {
     "path": "data/wardrobe.json",
-    "hash": "91b38e6d567c6e32",
+    "hash": "67b076675c00617e",
     "pieces": 282
   },
   "assets": [

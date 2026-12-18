@@ -16,7 +16,7 @@
     "#3f4c3e"
   ],
   "try_on_model": "tryon-hm.png",
-  "updated_at": "2026-10-27T12:13:00.132Z",
+  "updated_at": "2026-12-18T21:59:59.335Z",
   "seasonal": [
     {
       "id": "hm-spring",
@@ -778,9 +778,9 @@
         "verified_at": "2026-09-21T00:00:00+04:00"
       },
       "link_check": {
-        "state": "ok",
-        "status": 200,
-        "checked_at": "2026-10-25T04:42:30.899Z"
+        "state": "unverified",
+        "status": 403,
+        "checked_at": "2026-12-18T21:59:55.820Z"
       }
     },
     {
@@ -813,9 +813,9 @@
         "verified_at": "2026-09-21T00:00:00+04:00"
       },
       "link_check": {
-        "state": "ok",
-        "status": 200,
-        "checked_at": "2026-10-27T12:12:55.654Z"
+        "state": "unverified",
+        "status": 403,
+        "checked_at": "2026-12-18T21:59:55.851Z"
       }
     },
     {
@@ -848,9 +848,9 @@
         "verified_at": "2026-09-21T00:00:00+04:00"
       },
       "link_check": {
-        "state": "ok",
-        "status": 200,
-        "checked_at": "2026-09-24T11:47:06.476Z"
+        "state": "unverified",
+        "status": 403,
+        "checked_at": "2026-12-18T21:59:55.827Z"
       }
     },
     {
@@ -867,9 +867,9 @@
       "note": "A simple black boot keeps winter layers visually grounded.",
       "availability": "listed",
       "link_check": {
-        "state": "ok",
-        "status": 200,
-        "checked_at": "2026-10-23T04:50:37.508Z"
+        "state": "unverified",
+        "status": 403,
+        "checked_at": "2026-12-18T21:59:55.839Z"
       }
     },
     {
@@ -903,9 +903,9 @@
         "verified_at": "2026-09-21T00:00:00+04:00"
       },
       "link_check": {
-        "state": "ok",
-        "status": 200,
-        "checked_at": "2026-09-24T11:47:06.565Z"
+        "state": "unverified",
+        "status": 403,
+        "checked_at": "2026-12-18T21:59:55.801Z"
       }
     }
   ]
